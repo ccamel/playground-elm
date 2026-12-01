@@ -71,7 +71,7 @@
     "elm-json": "^0.2.13",
     "elm-review": "^2.13.5",
     "eslint": "^10.14.0",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint-config-prettier": "^10.1.9",
     "eslint-plugin-prettier": "^5.5.7",
     "github-fork-ribbon-css": "^0.2.3",
     "globals": "^17.14.0",
