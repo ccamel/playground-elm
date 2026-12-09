@@ -70,8 +70,8 @@ importers:
         specifier: ^0.2.3
         version: 0.2.3
       globals:
-        specifier: ^17.14.0
-        version: 17.14.0
+        specifier: ^17.15.0
+        version: 17.15.0
       node-elm-compiler:
         specifier: ^5.0.6
         version: 5.0.6
@@ -2393,8 +2393,8 @@ packages:
     resolution: {integrity: sha512-AhO5QUcj8llrbG09iWhPU2B204J1xnPeL8kQmVorSsy+Sjj1sk8gIyh6cUocGmH4L0UuhAJy+hJMRA4mgA4mFQ==}
     engines: {node: '>=8'}
 
-  globals@17.14.0:
-    resolution: {integrity: sha512-UtdkTVyAJePQv0J2M9Xe4L0ruNSDV314XiIJsADI2Zf40bcdAonE/D/OhAU8AT99oij9mhLByb+NvA3QWZYgCg==}
+  globals@17.15.0:
+    resolution: {integrity: sha512-OyBOdPnzu9B2lFpums9/4wcyNHx4haAxY2X5PgO9LqCvXJgKYMMr/1y4TU7om/vTy4eYqRsVes1ZTJEJYKap8Q==}
     engines: {node: '>=18'}
 
   globby@16.2.4:
@@ -6838,7 +6838,7 @@ snapshots:
     dependencies:
       type-fest: 0.20.2
 
-  globals@17.14.0: {}
+  globals@17.15.0: {}
 
   globby@16.2.4:
     dependencies:
